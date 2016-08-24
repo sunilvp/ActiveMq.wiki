@@ -1,9 +1,9 @@
 Welcome to the ActiveMq wiki!
 
-Steps for configuring git:
-git remote add origin https://github.com/sunilvp/ActiveMq.git
-git push -u origin master
-With this  we will have the repository setting on the intellij.
+Steps for configuring git:  
+git remote add origin https://github.com/sunilvp/ActiveMq.git  
+git push -u origin master  
+With this  we will have the repository setting on the intellij.  
 
 Steps for configuring git on intellij:
 Change the network proxy setting to enable it to communicate with git. 
