@@ -11,7 +11,8 @@ Setting http proxy: 135.245.168.45 and port as 8000 in use proxy settings.
 And in the github settings check if the git connection is working fine. 
 
 Starting multiple activemq instances:
- "./activemq create instanceB" inside the main bin folder of downloaded activeMq with this we will create a new instanse inside bin folder with name of given name.
+ `./activemq create instanceB`  
+ inside the main bin folder of downloaded activeMq with this we will create a new instanse inside bin folder with name of given name.
 
 Settings which has to be changed for multiple activemq instance to be running , common port numbers has to be changed:
 In the configuration file we have to change, the transport connectors to specify a different port numbers so that it will start in a seperate port.  
