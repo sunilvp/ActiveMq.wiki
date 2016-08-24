@@ -17,9 +17,9 @@ Starting multiple activemq instances:
 Settings which has to be changed for multiple activemq instance to be running , common port numbers has to be changed:
 In the configuration file we have to change, the transport connectors to specify a different port numbers so that it will start in a seperate port.  
 
-` <transportConnector name="openwire" uri="tcp://0.0.0.0:61618?maximumConnections=1000&  
-amp;wireformat.maxFrameSize=104857600"/>
-            <transportConnector name="amqp" uri="amqp://0.0.0.0:5674?maximumConnections=1000&  amp;wireformat.maxFrameSize=104857600"/>`
+` <transportConnector name="openwire" uri="tcp://0.0.0.0:61618?maximumConnections=1000&'    
+`amp;wireformat.maxFrameSize=104857600"/>  
+            `<transportConnector name="amqp" uri="amqp://0.0.0.0:5674?maximumConnections=1000&`    amp;wireformat.maxFrameSize=104857600"/>`  
 
 and change in jetty.xml the management console port for both so on different port it will be listening on.   
 
